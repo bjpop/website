@@ -1,4 +1,19 @@
 - abstract: |
+     <p>Background</p><p>Large duplications in the MSH2 gene are rarely reported and often with uncertain pathogenicity, impeding the diagnosis and management of Lynch syndrome. Here, the clinical relevance of a partial MSH2 duplication spanning exons 1-6 identified in multiple ostensibly unrelated Lynch syndrome families is resolved.</p><p>Methods</p><p>Eleven families from the UK (n=4), USA (n=1), and Australia (n=6) with an MSH2 exons1-6 duplication with loss of MSH2 protein expression identified from clinical or research testing underwent long-read sequencing and RNA-based analyses to characterise variant structure and pathogenicity. Haplotype analysis evaluated founder status.</p><p>Results</p><p>Two distinct variants were identified. Ten families had a recurrent 22,981-bp tandem duplication in direct orientation including complete 5′UTR and promoter elements. RNA analysis demonstrated aberrant splicing and loss of function, supporting a likely pathogenic classification. Haplotype analysis identified a shared 4.85-Mb region, that is estimated to have arisen ∼8 generations ago, supporting a UK founder origin. The remaining family was found to have a variant with alternative breakpoints and remains of uncertain significance.</p><p>Conclusion</p><p>Breakpoint identification and functional transcript analyses are essential for accurately interpreting structural variants, particularly partial duplications containing untranslated regions. Reclassifying this widespread founder duplication to likely pathogenic enables definitive Lynch syndrome diagnosis, guiding targeted cancer surveillance and cascade predictive testing for at-risk family members.</p>
+  authors: [Paul J. Parsons, Romy Walker, Khalid Mahmood, Rebecca N. Cohen, Alyson Bradbury, Mary Jones, Ryan O’Keeffe, Victoria Beshay, Treena Cranston, Sarah Richardson, Catharina Wenman, Jihoon E. Joo, Peter Georgeson, Julia Como, Bernard J. Pope, Mark A. Jenkins, Ingrid M. Winship, Finlay A. Macrae, Christophe Rosty, Polly A. Newcomb, Amanda I. Phipps, Ciaron McAnulty, Miranda Durkie, Daniel D. Buchanan, Mark Clendenning, Florentina Sava]
+  date: 3 December 2026  
+  doi: 10.1016/j.cancergen.2026.12.004  
+  issue:  
+  journal: Cancer Genetics  
+  keywords: "Lynch syndrome; tandem duplication; founder mutation; DNA mismatch repair; long-read sequencing" 
+  pmid: 
+  title: "RNA and Long-Read Sequencing Establish the Pathogenicity of an MSH2 Exons 1–6 Duplication: Characterisation of a potential UK founder mutation" 
+  type: Journal Article 
+  url: https://doi.org/10.1016/j.cancergen.2026.12.004
+  volume: 
+  year: 2026 
+
+- abstract: |
       Microbial constituents in the gastrointestinal tract, the urine and prostate tissue are being linked with clinical differences in prostate cancer, and a recent meta-analysis has linked periodontal disease to this cancer. Several hypotheses exist regarding how specific bacteria can contribute towards the development of prostate cancer. Recovering microbial genomes, and their genomic features, from clinical samples and investigating fine-scale taxonomy is a critical first step in investigating causality. Here, we describe the microbial diversity of samples associated with prostate cancer. Metagenomic assembly of non-human reads from the PanProstate Cancer Group, derived from blood, saliva samples and prostate tissue whole-genome data (N = 247), successfully reconstructed 249 highly complete bacterial genomes, predominantly from oral samples. Our data, reveals eighteen bacterial species from the oral cavity without species level classification, while demonstrating a wide range of known species. This approach enables us to gain additional insights of the microbes in cancer patients at no additional sequencing cost and has the potential to reveal new links that could improve our understanding of cancer initiation and development.
   authors: [A. Gihawi, A. Bampalis, S. Subramanian, Pan Prostate Cancer Group, G. S. Bova, A. Butler, N. M. Corcoran, F. Favero, V. Gnanapragasam, A. Hamid, C. Jung, Z. Kote Jarai, G. Leeman, M. Loda, J. Reimand, A. Sahli, T. Schlomm, T. N. Yamaguchi, J. Weischenfelft, C. Hovens, B. Pope, R. Bristow, M. N. Brook, K. C. L. Cheng, E. G. Girma, A. J. Gruber, H. H. He, E. L. Imada, G. M. Jakobsdottir, F. Khani, P. Lutsik, L. Marchionni, R. Molania, A. T. Papenfuss, D. Pellegrina, L. R. Queiroz, T. Rausch, B. Robinson, C. Zanettini, K. D. Sørensen, P. Lamy, G. Cancel-Tassin, O. Cussenot, R. A. Eeles, N. Annels, V. M. Hayes, R. Hurst, C. S. Cooper, D. S. Brewer ] 
   date: 20 October 2026 
@@ -6,7 +21,7 @@
   issue: 1 
   journal: npj Biofilms and Microbiomes  
   keywords:  
-  pmid: 
+  pmid: 42901952 
   title: "Recovering anaerobic bacterial genomes in saliva, tumour and blood whole genome sequencing data from patients with prostate cancer" 
   type: Journal Article 
   url: https://doi.org/10.1038/s41522-026-01140-2 
